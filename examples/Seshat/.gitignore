@@ -1,0 +1,9 @@
+xcuserdata
+xcshareddata
+*.wav
+*.mp3
+*.onnx
+.DS_Store
+ggml-base.bin
+ggml-small.bin
+Pods

@@ -1,0 +1,864 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXAggregateTarget section */
+		01D26C9790741D5F08E2B47A48D79331 /* onnxruntime-c */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = 1FAA34C873E6D52B09F47086906FF3E4 /* Build configuration list for PBXAggregateTarget "onnxruntime-c" */;
+			buildPhases = (
+				3CFBA14174592D8554CB04535DA6DCD3 /* [CP] Copy XCFrameworks */,
+			);
+			dependencies = (
+			);
+			name = "onnxruntime-c";
+		};
+/* End PBXAggregateTarget section */
+
+/* Begin PBXBuildFile section */
+		14CAE9B7DB2E7B5A5A6687F62B52438F /* ort_session.h in Headers */ = {isa = PBXBuildFile; fileRef = 330BEAA7267C637303CBD85DCF7F5780 /* ort_session.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		1DBD8378995205FD664EC83A03100CAD /* ort_env.mm in Sources */ = {isa = PBXBuildFile; fileRef = 41753961ED434BE614D9B304EACDB0D1 /* ort_env.mm */; settings = {COMPILER_FLAGS = "-std=c++17 -fobjc-arc-exceptions -Wall -Wextra -Werror"; }; };
+		2A33FEECFDD3DC8CA46AAD536484CE9F /* onnxruntime.h in Headers */ = {isa = PBXBuildFile; fileRef = 0A1A715E444BF0059E84D204CF99DEF7 /* onnxruntime.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3164B038683A505A1D568ED4CB31D917 /* cxx_utils.mm in Sources */ = {isa = PBXBuildFile; fileRef = D6837CEB5A6E5392B1BA9BD2694BCF39 /* cxx_utils.mm */; settings = {COMPILER_FLAGS = "-std=c++17 -fobjc-arc-exceptions -Wall -Wextra -Werror"; }; };
+		34FC40936BA51B7CCF102382A0166995 /* error_utils.h in Headers */ = {isa = PBXBuildFile; fileRef = 57D97EA82637990C976527256C7985E7 /* error_utils.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		519B465693CEE9444EC4AEAB84082C76 /* error_utils.mm in Sources */ = {isa = PBXBuildFile; fileRef = 42C1D9E7C5D73E2CF760816603C435C3 /* error_utils.mm */; settings = {COMPILER_FLAGS = "-std=c++17 -fobjc-arc-exceptions -Wall -Wextra -Werror"; }; };
+		5A31481741E6E32ABE8C34B3EB25AA99 /* cxx_api.h in Headers */ = {isa = PBXBuildFile; fileRef = FBC52CFF296CB90392452A250BBDA541 /* cxx_api.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		5E792C0057A81B69C499A13DF4AE7CDC /* onnxruntime-objc-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 630684EFCB37836DA1856DC73A379C91 /* onnxruntime-objc-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		80E74D17758591A598EE76E10F65760A /* ort_enums_internal.h in Headers */ = {isa = PBXBuildFile; fileRef = D815D2BA2194245163EADECA78D38D1D /* ort_enums_internal.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		8591892D14A1EC3353962EF85CFEEEA6 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */; };
+		893A870C09F9ABA5AA94FE5CB8E82AED /* ort_xnnpack_execution_provider.h in Headers */ = {isa = PBXBuildFile; fileRef = 5E9AFC285CDC1A7E56E81B7B4E1D1B68 /* ort_xnnpack_execution_provider.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		8D08E186C0BE36B0E54858B9D4620EDF /* ort_session.mm in Sources */ = {isa = PBXBuildFile; fileRef = 5809D921D8B6CCE0FADCA7B88CEDE909 /* ort_session.mm */; settings = {COMPILER_FLAGS = "-std=c++17 -fobjc-arc-exceptions -Wall -Wextra -Werror"; }; };
+		92718436A2BC426891CD48265E7DC2EF /* ort_coreml_execution_provider.mm in Sources */ = {isa = PBXBuildFile; fileRef = 53D00AC1BF71C2E395B0B867748D413B /* ort_coreml_execution_provider.mm */; settings = {COMPILER_FLAGS = "-std=c++17 -fobjc-arc-exceptions -Wall -Wextra -Werror"; }; };
+		9A8C7567B7AD0B7120B5A0AD9A5120C9 /* Pods-whisper.swiftui-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 318F84F1ACB7857A3197493DE8F51949 /* Pods-whisper.swiftui-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		9BCD14F8E93BE87186D2CD90456AAB48 /* ort_env.h in Headers */ = {isa = PBXBuildFile; fileRef = 02FD4B0C50CCED0AD8B1E0A400D85762 /* ort_env.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		AAB0D9544E2EE210DE39A3CEAD6A9CA6 /* ort_value_internal.h in Headers */ = {isa = PBXBuildFile; fileRef = CC254217B18EAA76B22879DE0F6EA7BC /* ort_value_internal.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		B867772E8A5CFAB2E2824100EC299AD2 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */; };
+		C044A1D51B253E296DD11ED85041E98C /* ort_custom_op_registration.h in Headers */ = {isa = PBXBuildFile; fileRef = 1A2B4E42257165D07B1D74B19B327A0F /* ort_custom_op_registration.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		CEEB4B1B95DE583ECB35386370F24249 /* ort_xnnpack_execution_provider.mm in Sources */ = {isa = PBXBuildFile; fileRef = 5D44243489E0E3B543E011D7C6F6B0EB /* ort_xnnpack_execution_provider.mm */; settings = {COMPILER_FLAGS = "-std=c++17 -fobjc-arc-exceptions -Wall -Wextra -Werror"; }; };
+		CF39B5E719474F800AF213E4722E12F3 /* assert_arc_enabled.mm in Sources */ = {isa = PBXBuildFile; fileRef = B0528849B2411DEA58A5BB17D2639207 /* assert_arc_enabled.mm */; settings = {COMPILER_FLAGS = "-std=c++17 -fobjc-arc-exceptions -Wall -Wextra -Werror"; }; };
+		D0DB630872F8BCF3DECAE5A5ECDCF239 /* cxx_utils.h in Headers */ = {isa = PBXBuildFile; fileRef = 44B58CD5416FCAE365F1BEBB423D7A78 /* cxx_utils.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		D68D8F4BCF809ABB28CAA3E7301FCFBC /* ort_value.mm in Sources */ = {isa = PBXBuildFile; fileRef = 11EF9FA0920DF7A90E364727284792FF /* ort_value.mm */; settings = {COMPILER_FLAGS = "-std=c++17 -fobjc-arc-exceptions -Wall -Wextra -Werror"; }; };
+		DBA3F32AAECD344589D1FD8D73EEBEB7 /* ort_enums.mm in Sources */ = {isa = PBXBuildFile; fileRef = DBA6E1599102FD1D5324E901E8352801 /* ort_enums.mm */; settings = {COMPILER_FLAGS = "-std=c++17 -fobjc-arc-exceptions -Wall -Wextra -Werror"; }; };
+		E3482A2985E9CFC562F77FFCF03FB8B4 /* Pods-whisper.swiftui-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 010666A8A8691820C75FA0501DDB408A /* Pods-whisper.swiftui-dummy.m */; };
+		E3A054B8649FB7C35019084C329504A2 /* ort_session_internal.h in Headers */ = {isa = PBXBuildFile; fileRef = 278695869725FEE335D0C4008405A611 /* ort_session_internal.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		ECD606DA9D9D39FB8B0078F9C90ED677 /* ort_enums.h in Headers */ = {isa = PBXBuildFile; fileRef = 352C35201891926E2E1E155A410F0EA8 /* ort_enums.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		F18E6E7BD7E6C19693A7749414AD124F /* onnxruntime-objc-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 359F6AAD4CAF848425A177CDAE1DBD39 /* onnxruntime-objc-dummy.m */; };
+		F487EBD94052DC5268A970145C0B6BE6 /* ort_coreml_execution_provider.h in Headers */ = {isa = PBXBuildFile; fileRef = F2E4DB96AF1806FA90F07B54F8BE783C /* ort_coreml_execution_provider.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		F75F0ACD1A6BBD82D50AEC575B5AD866 /* ort_env_internal.h in Headers */ = {isa = PBXBuildFile; fileRef = BA47E9FEF0040BC558FEE1F31C776F22 /* ort_env_internal.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		F76E7BC080DA98941746F613547A33BB /* ort_value.h in Headers */ = {isa = PBXBuildFile; fileRef = F54109C050E7758F41EE2656A454F0F2 /* ort_value.h */; settings = {ATTRIBUTES = (Public, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		37A5E1E0A176430E298E20FA7F0CCEF6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DD8A7EE9BACB64198DBBF12EA5122AC8;
+			remoteInfo = "onnxruntime-objc";
+		};
+		9D413A4090A8DF6EFA3033A7D79AB200 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 01D26C9790741D5F08E2B47A48D79331;
+			remoteInfo = "onnxruntime-c";
+		};
+		F6D45192E71F7A1A210C57E627C99006 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 01D26C9790741D5F08E2B47A48D79331;
+			remoteInfo = "onnxruntime-c";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		010666A8A8691820C75FA0501DDB408A /* Pods-whisper.swiftui-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-whisper.swiftui-dummy.m"; sourceTree = "<group>"; };
+		01B8C4BF75138EF517149AACCC4BEF0C /* coreml_provider_factory.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = coreml_provider_factory.h; path = Headers/coreml_provider_factory.h; sourceTree = "<group>"; };
+		01C05459C482E57BF1BDFBA560B0BF94 /* Pods-whisper.swiftui-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-whisper.swiftui-acknowledgements.plist"; sourceTree = "<group>"; };
+		02FD4B0C50CCED0AD8B1E0A400D85762 /* ort_env.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = ort_env.h; path = objectivec/include/ort_env.h; sourceTree = "<group>"; };
+		0A1A715E444BF0059E84D204CF99DEF7 /* onnxruntime.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = onnxruntime.h; path = objectivec/include/onnxruntime.h; sourceTree = "<group>"; };
+		11EF9FA0920DF7A90E364727284792FF /* ort_value.mm */ = {isa = PBXFileReference; includeInIndex = 1; name = ort_value.mm; path = objectivec/ort_value.mm; sourceTree = "<group>"; };
+		18BEF896D2A395212A8BBB821535A781 /* Pods-whisper.swiftui.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-whisper.swiftui.modulemap"; sourceTree = "<group>"; };
+		1A2B4E42257165D07B1D74B19B327A0F /* ort_custom_op_registration.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = ort_custom_op_registration.h; path = objectivec/include/ort_custom_op_registration.h; sourceTree = "<group>"; };
+		1E989E58A357AD27193D5AED1C2FC860 /* Pods-whisper.swiftui-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-whisper.swiftui-Info.plist"; sourceTree = "<group>"; };
+		1F1AC63A4CF53737091FC9C97EB74235 /* Pods-whisper.swiftui-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-whisper.swiftui-acknowledgements.markdown"; sourceTree = "<group>"; };
+		278695869725FEE335D0C4008405A611 /* ort_session_internal.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = ort_session_internal.h; path = objectivec/ort_session_internal.h; sourceTree = "<group>"; };
+		2B36334330B82A84D5B541E86B002D19 /* onnxruntime-objc.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "onnxruntime-objc.release.xcconfig"; sourceTree = "<group>"; };
+		2EAC494EAB25B7901A54D89C61914A07 /* onnxruntime_cxx_api.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = onnxruntime_cxx_api.h; path = Headers/onnxruntime_cxx_api.h; sourceTree = "<group>"; };
+		2F15AD2135952899E587ADF8B78410FB /* onnxruntime-c.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "onnxruntime-c.debug.xcconfig"; sourceTree = "<group>"; };
+		318F84F1ACB7857A3197493DE8F51949 /* Pods-whisper.swiftui-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-whisper.swiftui-umbrella.h"; sourceTree = "<group>"; };
+		330BEAA7267C637303CBD85DCF7F5780 /* ort_session.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = ort_session.h; path = objectivec/include/ort_session.h; sourceTree = "<group>"; };
+		352C35201891926E2E1E155A410F0EA8 /* ort_enums.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = ort_enums.h; path = objectivec/include/ort_enums.h; sourceTree = "<group>"; };
+		359F6AAD4CAF848425A177CDAE1DBD39 /* onnxruntime-objc-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "onnxruntime-objc-dummy.m"; sourceTree = "<group>"; };
+		41753961ED434BE614D9B304EACDB0D1 /* ort_env.mm */ = {isa = PBXFileReference; includeInIndex = 1; name = ort_env.mm; path = objectivec/ort_env.mm; sourceTree = "<group>"; };
+		428D225C35DB66B65A7346C3E40C395C /* Pods-whisper.swiftui.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-whisper.swiftui.release.xcconfig"; sourceTree = "<group>"; };
+		42C1D9E7C5D73E2CF760816603C435C3 /* error_utils.mm */ = {isa = PBXFileReference; includeInIndex = 1; name = error_utils.mm; path = objectivec/error_utils.mm; sourceTree = "<group>"; };
+		435830B7568D74E7D3351D48FCCAC3E5 /* onnxruntime_c_api.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = onnxruntime_c_api.h; path = Headers/onnxruntime_c_api.h; sourceTree = "<group>"; };
+		44B58CD5416FCAE365F1BEBB423D7A78 /* cxx_utils.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = cxx_utils.h; path = objectivec/cxx_utils.h; sourceTree = "<group>"; };
+		5030490E6635C8E980B933DA6DC81DC7 /* onnxruntime_float16.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = onnxruntime_float16.h; path = Headers/onnxruntime_float16.h; sourceTree = "<group>"; };
+		53D00AC1BF71C2E395B0B867748D413B /* ort_coreml_execution_provider.mm */ = {isa = PBXFileReference; includeInIndex = 1; name = ort_coreml_execution_provider.mm; path = objectivec/ort_coreml_execution_provider.mm; sourceTree = "<group>"; };
+		57D97EA82637990C976527256C7985E7 /* error_utils.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = error_utils.h; path = objectivec/error_utils.h; sourceTree = "<group>"; };
+		5809D921D8B6CCE0FADCA7B88CEDE909 /* ort_session.mm */ = {isa = PBXFileReference; includeInIndex = 1; name = ort_session.mm; path = objectivec/ort_session.mm; sourceTree = "<group>"; };
+		594B54CBC5D5D4201163BDCE33BBA4F5 /* onnxruntime-objc.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "onnxruntime-objc.modulemap"; sourceTree = "<group>"; };
+		5D44243489E0E3B543E011D7C6F6B0EB /* ort_xnnpack_execution_provider.mm */ = {isa = PBXFileReference; includeInIndex = 1; name = ort_xnnpack_execution_provider.mm; path = objectivec/ort_xnnpack_execution_provider.mm; sourceTree = "<group>"; };
+		5E9AFC285CDC1A7E56E81B7B4E1D1B68 /* ort_xnnpack_execution_provider.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = ort_xnnpack_execution_provider.h; path = objectivec/include/ort_xnnpack_execution_provider.h; sourceTree = "<group>"; };
+		630684EFCB37836DA1856DC73A379C91 /* onnxruntime-objc-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "onnxruntime-objc-umbrella.h"; sourceTree = "<group>"; };
+		6CCA51BB3BD5454FC3CBE3A91764B374 /* cpu_provider_factory.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = cpu_provider_factory.h; path = Headers/cpu_provider_factory.h; sourceTree = "<group>"; };
+		73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS14.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		8AB37AA17EBB9EC055C335C6956F77D3 /* onnxruntime_run_options_config_keys.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = onnxruntime_run_options_config_keys.h; path = Headers/onnxruntime_run_options_config_keys.h; sourceTree = "<group>"; };
+		8D88FD098FAF18D3D5F6820B94A7BB13 /* onnxruntime_cxx_inline.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = onnxruntime_cxx_inline.h; path = Headers/onnxruntime_cxx_inline.h; sourceTree = "<group>"; };
+		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		AF44BE896BEBBE099592D03904279C1C /* onnxruntime-objc */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "onnxruntime-objc"; path = onnxruntime_objc.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		B0528849B2411DEA58A5BB17D2639207 /* assert_arc_enabled.mm */ = {isa = PBXFileReference; includeInIndex = 1; name = assert_arc_enabled.mm; path = objectivec/assert_arc_enabled.mm; sourceTree = "<group>"; };
+		BA47E9FEF0040BC558FEE1F31C776F22 /* ort_env_internal.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = ort_env_internal.h; path = objectivec/ort_env_internal.h; sourceTree = "<group>"; };
+		BB78B880ED36EFBAEF561E5F3FD1AF80 /* onnxruntime-objc-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "onnxruntime-objc-prefix.pch"; sourceTree = "<group>"; };
+		C066CE23CAC21FC5AF2528028D031603 /* Pods-whisper.swiftui */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-whisper.swiftui"; path = Pods_whisper_swiftui.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		C54E2EBAADE0D5C4E8013A1699857817 /* onnxruntime-c.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "onnxruntime-c.release.xcconfig"; sourceTree = "<group>"; };
+		C8A76FB954A1FCDB5F5274E5CD613915 /* onnxruntime_session_options_config_keys.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = onnxruntime_session_options_config_keys.h; path = Headers/onnxruntime_session_options_config_keys.h; sourceTree = "<group>"; };
+		CC254217B18EAA76B22879DE0F6EA7BC /* ort_value_internal.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = ort_value_internal.h; path = objectivec/ort_value_internal.h; sourceTree = "<group>"; };
+		D6837CEB5A6E5392B1BA9BD2694BCF39 /* cxx_utils.mm */ = {isa = PBXFileReference; includeInIndex = 1; name = cxx_utils.mm; path = objectivec/cxx_utils.mm; sourceTree = "<group>"; };
+		D815D2BA2194245163EADECA78D38D1D /* ort_enums_internal.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = ort_enums_internal.h; path = objectivec/ort_enums_internal.h; sourceTree = "<group>"; };
+		DA51399B1D43DBB509CAC66A9DC823A5 /* onnxruntime-objc.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "onnxruntime-objc.debug.xcconfig"; sourceTree = "<group>"; };
+		DBA6E1599102FD1D5324E901E8352801 /* ort_enums.mm */ = {isa = PBXFileReference; includeInIndex = 1; name = ort_enums.mm; path = objectivec/ort_enums.mm; sourceTree = "<group>"; };
+		EA4FB67DBC28DA926C39A4FFEF769270 /* onnxruntime-objc-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "onnxruntime-objc-Info.plist"; sourceTree = "<group>"; };
+		F1BDDD485372A0C5E5F0F89C1AA0CC91 /* onnxruntime-c-xcframeworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "onnxruntime-c-xcframeworks.sh"; sourceTree = "<group>"; };
+		F2E4DB96AF1806FA90F07B54F8BE783C /* ort_coreml_execution_provider.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = ort_coreml_execution_provider.h; path = objectivec/include/ort_coreml_execution_provider.h; sourceTree = "<group>"; };
+		F54109C050E7758F41EE2656A454F0F2 /* ort_value.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = ort_value.h; path = objectivec/include/ort_value.h; sourceTree = "<group>"; };
+		FBC52CFF296CB90392452A250BBDA541 /* cxx_api.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = cxx_api.h; path = objectivec/cxx_api.h; sourceTree = "<group>"; };
+		FE85AED2D7D0F7AE2850E8E7D1356430 /* onnxruntime.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; path = onnxruntime.xcframework; sourceTree = "<group>"; };
+		FF6EADEF28E495CAF3E225CDE0072639 /* Pods-whisper.swiftui.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-whisper.swiftui.debug.xcconfig"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		23F8CC303DBB87D477FD9786400D97FC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B867772E8A5CFAB2E2824100EC299AD2 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9E6EF32971A299EF7D8E9E9813F31E5D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8591892D14A1EC3353962EF85CFEEEA6 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		418B18894CD3C2670C63A2E94BC57971 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				88503C964046E5383AD89D280EB835A4 /* onnxruntime-c */,
+				FD9AF8E90C0AA95D42845C62E8C1F96C /* onnxruntime-objc */,
+			);
+			name = Pods;
+			sourceTree = "<group>";
+		};
+		4700852F618DAB85A91CBDEC04A2E856 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				594B54CBC5D5D4201163BDCE33BBA4F5 /* onnxruntime-objc.modulemap */,
+				359F6AAD4CAF848425A177CDAE1DBD39 /* onnxruntime-objc-dummy.m */,
+				EA4FB67DBC28DA926C39A4FFEF769270 /* onnxruntime-objc-Info.plist */,
+				BB78B880ED36EFBAEF561E5F3FD1AF80 /* onnxruntime-objc-prefix.pch */,
+				630684EFCB37836DA1856DC73A379C91 /* onnxruntime-objc-umbrella.h */,
+				DA51399B1D43DBB509CAC66A9DC823A5 /* onnxruntime-objc.debug.xcconfig */,
+				2B36334330B82A84D5B541E86B002D19 /* onnxruntime-objc.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/onnxruntime-objc";
+			sourceTree = "<group>";
+		};
+		519CC4C5832E5C65F002BDC00C2244C6 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				FE85AED2D7D0F7AE2850E8E7D1356430 /* onnxruntime.xcframework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		578452D2E740E91742655AC8F1636D1F /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		725C2AE535E67123FDE1140B7D6A9FAA /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				B0528849B2411DEA58A5BB17D2639207 /* assert_arc_enabled.mm */,
+				FBC52CFF296CB90392452A250BBDA541 /* cxx_api.h */,
+				44B58CD5416FCAE365F1BEBB423D7A78 /* cxx_utils.h */,
+				D6837CEB5A6E5392B1BA9BD2694BCF39 /* cxx_utils.mm */,
+				57D97EA82637990C976527256C7985E7 /* error_utils.h */,
+				42C1D9E7C5D73E2CF760816603C435C3 /* error_utils.mm */,
+				0A1A715E444BF0059E84D204CF99DEF7 /* onnxruntime.h */,
+				F2E4DB96AF1806FA90F07B54F8BE783C /* ort_coreml_execution_provider.h */,
+				53D00AC1BF71C2E395B0B867748D413B /* ort_coreml_execution_provider.mm */,
+				1A2B4E42257165D07B1D74B19B327A0F /* ort_custom_op_registration.h */,
+				352C35201891926E2E1E155A410F0EA8 /* ort_enums.h */,
+				DBA6E1599102FD1D5324E901E8352801 /* ort_enums.mm */,
+				D815D2BA2194245163EADECA78D38D1D /* ort_enums_internal.h */,
+				02FD4B0C50CCED0AD8B1E0A400D85762 /* ort_env.h */,
+				41753961ED434BE614D9B304EACDB0D1 /* ort_env.mm */,
+				BA47E9FEF0040BC558FEE1F31C776F22 /* ort_env_internal.h */,
+				330BEAA7267C637303CBD85DCF7F5780 /* ort_session.h */,
+				5809D921D8B6CCE0FADCA7B88CEDE909 /* ort_session.mm */,
+				278695869725FEE335D0C4008405A611 /* ort_session_internal.h */,
+				F54109C050E7758F41EE2656A454F0F2 /* ort_value.h */,
+				11EF9FA0920DF7A90E364727284792FF /* ort_value.mm */,
+				CC254217B18EAA76B22879DE0F6EA7BC /* ort_value_internal.h */,
+				5E9AFC285CDC1A7E56E81B7B4E1D1B68 /* ort_xnnpack_execution_provider.h */,
+				5D44243489E0E3B543E011D7C6F6B0EB /* ort_xnnpack_execution_provider.mm */,
+			);
+			name = Core;
+			sourceTree = "<group>";
+		};
+		82C04989C1B135DFDAC50B9EBD2344CE /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				F1BDDD485372A0C5E5F0F89C1AA0CC91 /* onnxruntime-c-xcframeworks.sh */,
+				2F15AD2135952899E587ADF8B78410FB /* onnxruntime-c.debug.xcconfig */,
+				C54E2EBAADE0D5C4E8013A1699857817 /* onnxruntime-c.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/onnxruntime-c";
+			sourceTree = "<group>";
+		};
+		88503C964046E5383AD89D280EB835A4 /* onnxruntime-c */ = {
+			isa = PBXGroup;
+			children = (
+				01B8C4BF75138EF517149AACCC4BEF0C /* coreml_provider_factory.h */,
+				6CCA51BB3BD5454FC3CBE3A91764B374 /* cpu_provider_factory.h */,
+				435830B7568D74E7D3351D48FCCAC3E5 /* onnxruntime_c_api.h */,
+				2EAC494EAB25B7901A54D89C61914A07 /* onnxruntime_cxx_api.h */,
+				8D88FD098FAF18D3D5F6820B94A7BB13 /* onnxruntime_cxx_inline.h */,
+				5030490E6635C8E980B933DA6DC81DC7 /* onnxruntime_float16.h */,
+				8AB37AA17EBB9EC055C335C6956F77D3 /* onnxruntime_run_options_config_keys.h */,
+				C8A76FB954A1FCDB5F5274E5CD613915 /* onnxruntime_session_options_config_keys.h */,
+				519CC4C5832E5C65F002BDC00C2244C6 /* Frameworks */,
+				82C04989C1B135DFDAC50B9EBD2344CE /* Support Files */,
+			);
+			name = "onnxruntime-c";
+			path = "onnxruntime-c";
+			sourceTree = "<group>";
+		};
+		9D7841B00AEB315C7E777BCF1BC7E84E /* Targets Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				E65DB13481CD8D7352D56E0CF910824B /* Pods-whisper.swiftui */,
+			);
+			name = "Targets Support Files";
+			sourceTree = "<group>";
+		};
+		CF1408CF629C7361332E53B88F7BD30C = {
+			isa = PBXGroup;
+			children = (
+				9D940727FF8FB9C785EB98E56350EF41 /* Podfile */,
+				D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */,
+				418B18894CD3C2670C63A2E94BC57971 /* Pods */,
+				CF7895099279C34EA539A318A4B847C8 /* Products */,
+				9D7841B00AEB315C7E777BCF1BC7E84E /* Targets Support Files */,
+			);
+			sourceTree = "<group>";
+		};
+		CF7895099279C34EA539A318A4B847C8 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AF44BE896BEBBE099592D03904279C1C /* onnxruntime-objc */,
+				C066CE23CAC21FC5AF2528028D031603 /* Pods-whisper.swiftui */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				578452D2E740E91742655AC8F1636D1F /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		E65DB13481CD8D7352D56E0CF910824B /* Pods-whisper.swiftui */ = {
+			isa = PBXGroup;
+			children = (
+				18BEF896D2A395212A8BBB821535A781 /* Pods-whisper.swiftui.modulemap */,
+				1F1AC63A4CF53737091FC9C97EB74235 /* Pods-whisper.swiftui-acknowledgements.markdown */,
+				01C05459C482E57BF1BDFBA560B0BF94 /* Pods-whisper.swiftui-acknowledgements.plist */,
+				010666A8A8691820C75FA0501DDB408A /* Pods-whisper.swiftui-dummy.m */,
+				1E989E58A357AD27193D5AED1C2FC860 /* Pods-whisper.swiftui-Info.plist */,
+				318F84F1ACB7857A3197493DE8F51949 /* Pods-whisper.swiftui-umbrella.h */,
+				FF6EADEF28E495CAF3E225CDE0072639 /* Pods-whisper.swiftui.debug.xcconfig */,
+				428D225C35DB66B65A7346C3E40C395C /* Pods-whisper.swiftui.release.xcconfig */,
+			);
+			name = "Pods-whisper.swiftui";
+			path = "Target Support Files/Pods-whisper.swiftui";
+			sourceTree = "<group>";
+		};
+		FD9AF8E90C0AA95D42845C62E8C1F96C /* onnxruntime-objc */ = {
+			isa = PBXGroup;
+			children = (
+				725C2AE535E67123FDE1140B7D6A9FAA /* Core */,
+				4700852F618DAB85A91CBDEC04A2E856 /* Support Files */,
+			);
+			name = "onnxruntime-objc";
+			path = "onnxruntime-objc";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		307CADE86E6132DB0AD1FAAED6D5377C /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9A8C7567B7AD0B7120B5A0AD9A5120C9 /* Pods-whisper.swiftui-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BC1E36B217FAF0DF49A2ECDEA2E4E9D7 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5A31481741E6E32ABE8C34B3EB25AA99 /* cxx_api.h in Headers */,
+				D0DB630872F8BCF3DECAE5A5ECDCF239 /* cxx_utils.h in Headers */,
+				34FC40936BA51B7CCF102382A0166995 /* error_utils.h in Headers */,
+				2A33FEECFDD3DC8CA46AAD536484CE9F /* onnxruntime.h in Headers */,
+				5E792C0057A81B69C499A13DF4AE7CDC /* onnxruntime-objc-umbrella.h in Headers */,
+				F487EBD94052DC5268A970145C0B6BE6 /* ort_coreml_execution_provider.h in Headers */,
+				C044A1D51B253E296DD11ED85041E98C /* ort_custom_op_registration.h in Headers */,
+				ECD606DA9D9D39FB8B0078F9C90ED677 /* ort_enums.h in Headers */,
+				80E74D17758591A598EE76E10F65760A /* ort_enums_internal.h in Headers */,
+				9BCD14F8E93BE87186D2CD90456AAB48 /* ort_env.h in Headers */,
+				F75F0ACD1A6BBD82D50AEC575B5AD866 /* ort_env_internal.h in Headers */,
+				14CAE9B7DB2E7B5A5A6687F62B52438F /* ort_session.h in Headers */,
+				E3A054B8649FB7C35019084C329504A2 /* ort_session_internal.h in Headers */,
+				F76E7BC080DA98941746F613547A33BB /* ort_value.h in Headers */,
+				AAB0D9544E2EE210DE39A3CEAD6A9CA6 /* ort_value_internal.h in Headers */,
+				893A870C09F9ABA5AA94FE5CB8E82AED /* ort_xnnpack_execution_provider.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		AA70302A40F15D0F4C2285C1EEDA7278 /* Pods-whisper.swiftui */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 025C6EFA9596FA16DA0B165CBC582B09 /* Build configuration list for PBXNativeTarget "Pods-whisper.swiftui" */;
+			buildPhases = (
+				307CADE86E6132DB0AD1FAAED6D5377C /* Headers */,
+				A03FAD02CFCBCA1B49D29894E487F8A5 /* Sources */,
+				23F8CC303DBB87D477FD9786400D97FC /* Frameworks */,
+				AE29FD7FA6FC49AD6908BA9910F19822 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				674DDB62E522EA783028F3966E1298CE /* PBXTargetDependency */,
+				41926567A9F9DFBC4C099F35A513F1B7 /* PBXTargetDependency */,
+			);
+			name = "Pods-whisper.swiftui";
+			productName = Pods_whisper_swiftui;
+			productReference = C066CE23CAC21FC5AF2528028D031603 /* Pods-whisper.swiftui */;
+			productType = "com.apple.product-type.framework";
+		};
+		DD8A7EE9BACB64198DBBF12EA5122AC8 /* onnxruntime-objc */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1ABB7B5015457D4F66C9AE8922045727 /* Build configuration list for PBXNativeTarget "onnxruntime-objc" */;
+			buildPhases = (
+				BC1E36B217FAF0DF49A2ECDEA2E4E9D7 /* Headers */,
+				AB362F0E4FEC9D1C5D3878726E8D9D72 /* Sources */,
+				9E6EF32971A299EF7D8E9E9813F31E5D /* Frameworks */,
+				FB5D436F01B00893C0ACA937A427AFC6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				29FD4AB4E3C7978B6F075E26EA9B9AAE /* PBXTargetDependency */,
+			);
+			name = "onnxruntime-objc";
+			productName = onnxruntime_objc;
+			productReference = AF44BE896BEBBE099592D03904279C1C /* onnxruntime-objc */;
+			productType = "com.apple.product-type.framework";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BFDFE7DC352907FC980B868725387E98 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+			};
+			buildConfigurationList = 4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
+			productRefGroup = CF7895099279C34EA539A318A4B847C8 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				01D26C9790741D5F08E2B47A48D79331 /* onnxruntime-c */,
+				DD8A7EE9BACB64198DBBF12EA5122AC8 /* onnxruntime-objc */,
+				AA70302A40F15D0F4C2285C1EEDA7278 /* Pods-whisper.swiftui */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AE29FD7FA6FC49AD6908BA9910F19822 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FB5D436F01B00893C0ACA937A427AFC6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		3CFBA14174592D8554CB04535DA6DCD3 /* [CP] Copy XCFrameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/onnxruntime-c/onnxruntime-c-xcframeworks-input-files.xcfilelist",
+			);
+			name = "[CP] Copy XCFrameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/onnxruntime-c/onnxruntime-c-xcframeworks-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/onnxruntime-c/onnxruntime-c-xcframeworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A03FAD02CFCBCA1B49D29894E487F8A5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E3482A2985E9CFC562F77FFCF03FB8B4 /* Pods-whisper.swiftui-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AB362F0E4FEC9D1C5D3878726E8D9D72 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CF39B5E719474F800AF213E4722E12F3 /* assert_arc_enabled.mm in Sources */,
+				3164B038683A505A1D568ED4CB31D917 /* cxx_utils.mm in Sources */,
+				519B465693CEE9444EC4AEAB84082C76 /* error_utils.mm in Sources */,
+				F18E6E7BD7E6C19693A7749414AD124F /* onnxruntime-objc-dummy.m in Sources */,
+				92718436A2BC426891CD48265E7DC2EF /* ort_coreml_execution_provider.mm in Sources */,
+				DBA3F32AAECD344589D1FD8D73EEBEB7 /* ort_enums.mm in Sources */,
+				1DBD8378995205FD664EC83A03100CAD /* ort_env.mm in Sources */,
+				8D08E186C0BE36B0E54858B9D4620EDF /* ort_session.mm in Sources */,
+				D68D8F4BCF809ABB28CAA3E7301FCFBC /* ort_value.mm in Sources */,
+				CEEB4B1B95DE583ECB35386370F24249 /* ort_xnnpack_execution_provider.mm in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		29FD4AB4E3C7978B6F075E26EA9B9AAE /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "onnxruntime-c";
+			target = 01D26C9790741D5F08E2B47A48D79331 /* onnxruntime-c */;
+			targetProxy = 9D413A4090A8DF6EFA3033A7D79AB200 /* PBXContainerItemProxy */;
+		};
+		41926567A9F9DFBC4C099F35A513F1B7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "onnxruntime-objc";
+			target = DD8A7EE9BACB64198DBBF12EA5122AC8 /* onnxruntime-objc */;
+			targetProxy = 37A5E1E0A176430E298E20FA7F0CCEF6 /* PBXContainerItemProxy */;
+		};
+		674DDB62E522EA783028F3966E1298CE /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "onnxruntime-c";
+			target = 01D26C9790741D5F08E2B47A48D79331 /* onnxruntime-c */;
+			targetProxy = F6D45192E71F7A1A210C57E627C99006 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1AD9B0AF9F1FC498A9D8E94AB4998862 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 428D225C35DB66B65A7346C3E40C395C /* Pods-whisper.swiftui.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-whisper.swiftui/Pods-whisper.swiftui-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-whisper.swiftui/Pods-whisper.swiftui.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		29FA9B6FC10322836C1AB2F0181641D7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = FF6EADEF28E495CAF3E225CDE0072639 /* Pods-whisper.swiftui.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-whisper.swiftui/Pods-whisper.swiftui-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-whisper.swiftui/Pods-whisper.swiftui.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		475A40A2FD48F4C7C7C1019FBE145808 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 2B36334330B82A84D5B541E86B002D19 /* onnxruntime-objc.release.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/onnxruntime-objc/onnxruntime-objc-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/onnxruntime-objc/onnxruntime-objc-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/onnxruntime-objc/onnxruntime-objc.modulemap";
+				PRODUCT_MODULE_NAME = onnxruntime_objc;
+				PRODUCT_NAME = onnxruntime_objc;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		82E95548D314FBB7AF323CCE09205C32 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 2F15AD2135952899E587ADF8B78410FB /* onnxruntime-c.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		90D4D09BCB6A4660E43ACBE9ECB6FE9A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_DEBUG=1",
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Debug;
+		};
+		9553C89E183877A5CB2F3C6801BEC129 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_RELEASE=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Release;
+		};
+		A1E19C6064AD162DD8B861951DD8193F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = DA51399B1D43DBB509CAC66A9DC823A5 /* onnxruntime-objc.debug.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/onnxruntime-objc/onnxruntime-objc-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/onnxruntime-objc/onnxruntime-objc-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/onnxruntime-objc/onnxruntime-objc.modulemap";
+				PRODUCT_MODULE_NAME = onnxruntime_objc;
+				PRODUCT_NAME = onnxruntime_objc;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		E8095DD3F53809AB089CCA5E4073A60E /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = C54E2EBAADE0D5C4E8013A1699857817 /* onnxruntime-c.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		025C6EFA9596FA16DA0B165CBC582B09 /* Build configuration list for PBXNativeTarget "Pods-whisper.swiftui" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				29FA9B6FC10322836C1AB2F0181641D7 /* Debug */,
+				1AD9B0AF9F1FC498A9D8E94AB4998862 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1ABB7B5015457D4F66C9AE8922045727 /* Build configuration list for PBXNativeTarget "onnxruntime-objc" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A1E19C6064AD162DD8B861951DD8193F /* Debug */,
+				475A40A2FD48F4C7C7C1019FBE145808 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1FAA34C873E6D52B09F47086906FF3E4 /* Build configuration list for PBXAggregateTarget "onnxruntime-c" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				82E95548D314FBB7AF323CCE09205C32 /* Debug */,
+				E8095DD3F53809AB089CCA5E4073A60E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				90D4D09BCB6A4660E43ACBE9ECB6FE9A /* Debug */,
+				9553C89E183877A5CB2F3C6801BEC129 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+}
